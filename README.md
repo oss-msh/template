@@ -1,89 +1,149 @@
-> **템플릿 사용 방법**
-> 1. https://github.com/oss-msh/template 에서 "Use this template"을 선택하면 oss-msh organization에 새로운 repository가 생성됩니다.
-> 2. 스터디 리더는 새로 만들어진 repository에 접속 후 아래 내용을 참고하여 가이드를 수정합니다.
-> 3. 기본 세팅법 및 가이드 정리가 완료됐다면, 팀원들은 해당 repository 주소를 공유해주세요.
+> [!NOTE]
+> **템플릿 사용 방법 (스터디 리더용)**
+>
+> 1. https://github.com/oss-msh/template 에서 "Use this template"을 선택합니다.
+> 2. Owner를 `oss-msh`로 지정하여 Repository를 생성합니다.
+> 3. 선정된 주제에 맞게 제목, 소개 및 참고 자료를 수정합니다.
+> 4. [Repository 설정 가이드](https://github.com/oss-msh/template/blob/main/SETUP.md)를 참고하여 설정합니다.
+> 5. 이 안내문을 삭제하고 멤버들에게 Repository 주소를 공유해 주세요.
 
-# 🚀 [선정된 기술 스택 이름]
+# 🚀 [선정된 주제 이름]
 
-[선정된 기술 스택 이름](해당 github 주소)을 활용하여 개발자들이 실무에서 바로 재사용할 수 있는 [플러그인/에이전트/템플릿]을 모아놓은 모듈형 오픈소스 리포지토리입니다.
+[선정된 기술 또는 소프트웨어에 대한 간단한 소개]
+
+해당 기술을 활용한 개발 결과물, 활용 사례, 기술 실험 및 다양한 노하우를 모아놓은 스터디 Repository입니다.
+
+개발 경험 및 활동 트랙에 관계없이 누구나 자유롭게 기여할 수 있습니다.
+
+> [!TIP]
+> 거창한 프로젝트나 전문적인 기술 문서를 작성하지 않아도 괜찮습니다.  
+> 직접 사용해 본 후기, 작은 발견, 간단한 활용법도 환영합니다! 🌱
 
 <br/>
 
-## 🛠️ Prerequisites (사전 준비)
+## 🔗 참고 자료 (Resources)
 
-프로젝트를 실행하기 위해 로컬 환경에 아래 도구들이 설치되어 있어야 합니다.
-* **Language:** Python 3.10+ 이상
-* **AI Environment (택 1 또는 필수 기재):**
-  * 로컬 LLM 구동을 위한 [Ollama](https://ollama.com/) (모델: `llama3`, `deepseek-coder` 등)
-  * Google AI Studio에서 발급받은 [Gemini API Key](https://aistudio.google.com/) (무료 티어)
+* 공식 홈페이지:
+* 공식 문서:
+* GitHub:
+
+※ 참고할 만한 자료가 있다면 멤버 누구나 자유롭게 추가해 주세요.
 
 <br/>
 
-## 💻 Local Setup (로컬 환경 세팅)
+## 📂 Directory Structure (폴더 구조)
 
-### 1. Repository Fork & Clone
-organization 메인 레포를 본인의 개인 계정으로 **Fork**한 뒤, 로컬 PC로 클론합니다.
+```text
+repository/
+├── README.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── .gitignore
+├── projects/       # 개발 결과물, 플러그인, 자동화 프로그램
+├── use-cases/      # 실제 활용 사례 및 사용 후기
+├── experiments/    # 기술 실험, 비교 및 테스트 결과
+└── guides/         # 설치 방법, 활용 노하우, 트러블슈팅
+```
+
+Developer Track과 Explorer Track의 폴더는 따로 구분하지 않습니다.
+
+개발자도 활용 사례를 작성할 수 있고, 비개발자도 AI를 활용해 프로그램을 만들 수 있습니다.
+
+위 폴더 구조는 기본 가이드이며, 주제 및 결과물의 특성에 따라 자유롭게 확장할 수 있습니다.
+
+<br/>
+
+## 🧭 활동 방향 (Activity Tracks)
+
+| 💻 Developer Track | 🔍 Explorer Track |
+| --- | --- |
+| 기능 및 프로그램 개발 | 프로그램 활용법 탐구 |
+| 플러그인 및 자동화 개발 | 실제 사용 후기 및 활용 사례 |
+| 기술 분석 및 실험 | 기능 비교 및 테스트 |
+| 오픈소스 기여 | 활용 가이드 및 아이디어 공유 |
+
+※ 트랙과 관계없이 서로의 경험을 공유하고 자유롭게 협업할 수 있습니다.
+
+<br/>
+
+## 🤝 Contribution (기여 방법)
+
+자신이 발견한 기술, 활용법, 개발 결과물 등을 자유롭게 공유해 주세요.
+
+| 기여 내용 | 추천 방법 |
+| --- | --- |
+| 개발 결과물 | Pull Request |
+| 활용 사례 및 기술 문서 | Pull Request 또는 Discussions |
+| 간단한 사용 후기 | Discussions |
+| 버그 및 기능 개선 제안 | Issue |
+| 질문 및 토론 | Discussions 또는 Discord |
+
+### 방법 A. GitHub를 활용한 직접 기여
+
+GitHub 웹에서 직접 문서를 작성하거나, Repository를 Fork하여 로컬 환경에서 작업할 수 있습니다.
+
 ```bash
 git clone https://github.com/[본인-유저네임]/[레포-이름].git
 cd [레포-이름]
 ```
 
-### 2. 가상환경 구축 및 의존성 설치
-사용하시는 패키지 매니저(Poetry, venv, pipenv 등)에 맞는 명령어를 적어주세요.
+작업이 완료되면 Organization Repository로 PR(Pull Request)을 생성해 주세요.
 
-- 예시: venv 기준
-```bash
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
+### 방법 B. AI 도구를 활용한 기여
 
-### 3. 환경 변수 세팅 (.env)
-프로젝트 루트 디렉토리에 .env 파일을 생성하고 필요한 API 키를 입력합니다.
-```plaintext
-# 필요한 API 키 예시 (선택된 주제에 맞게 남겨두세요)
-GEMINI_API_KEY=your_gemini_api_key_here
-OPENAI_API_KEY=your_openai_api_key_here
-```
+AI 도구를 활용하여 코드 작성, 문서 정리, GitHub 업로드 및 PR 생성 등을 진행해도 좋습니다.
 
-<br/>
+Git이나 GitHub 사용이 익숙하지 않더라도 AI의 도움을 받아 직접 기여해 보세요!
 
-## 🏃‍♂️ How to Run (기본 예시 실행 방법)
-```bash
-python main.py
+단, AI가 생성하거나 업로드하는 내용은 공개 전에 직접 확인해 주세요.
 
-# 성공 출력 예시:
-# [System] 기본 에이전트 환경 세팅 완료! Ollama/Gemini 모델 연결에 성공했습니다.
-```
+### 방법 C. 채팅방을 통한 공유 및 협업
+
+GitHub 사용이 익숙하지 않다면 마사학 OSS 채팅방에 경험이나 결과물을 공유해 주셔도 좋습니다.
+
+GitHub 사용에 익숙한 다른 멤버와 협력하여 내용을 문서로 정리하거나 Repository에 남기는 것도 가능합니다.
+
+이 경우 작성자의 동의를 받고, 원본 작성자와 정리자의 기여를 함께 기록해 주세요.
+
+※ 다른 멤버의 자료를 대신 정리하는 것은 자발적인 협업이며 필수가 아닙니다.
+
+자세한 기여 방법은 [CONTRIBUTING.md](./CONTRIBUTING.md)를 참고해 주세요.
 
 <br/>
 
-## 📂 Directory Structure (폴더 구조)
-각자 독립된 환경에서 충돌 없이 작업할 수 있도록 아래와 같이 폴더 구조가 설계되어 있습니다.
-```bash
-[project-root]/
-├── core/                 # 리더가 세팅한 핵심 베이스 엔진 및 공통 인터페이스
-├── plugins/              # 멤버들이 각자 폴더/파일을 파서 기여할 공간
-│   ├── __init__.py
-│   ├── sample_plugin.py  # 리더가 작성해 둔 참고용 샘플 코드
-│   └── [개인_프로젝트명]/    # (2주차에 각자 생성할 공간)
-├── requirements.txt
-└── README.md
-```
+## 📝 활동 기록
 
-<br/>
+기록의 형식이나 분량은 별도로 제한하지 않습니다.
 
-## 🤝 Contribution Guide (기여 방법)
+어떤 프로그램을 사용했는지, 어떻게 활용했는지, 어떤 점이 좋거나 아쉬웠는지 등 자신의 경험을 자유롭게 남겨주세요.
 
-Single Repo + 개인 Fork 방식으로 협업합니다. 코드 충돌을 방지하기 위해 아래 규칙을 지켜주세요.
-- plugins/ 폴더 밑에 본인의 기능 이름으로 파이썬 파일(또는 폴더)을 생성합니다.
-- core/에 정의된 베이스 인터페이스(BaseTool 또는 BaseAgent)를 상속받아 기능을 구현합니다.
-- 로컬 테스트가 완료되면 본인 레포에 푸시 후, Org 레포의 main 브랜치로 PR(Pull Request)을 날려주세요.
-- 리뷰 품앗이: PR을 날린 후 다른 멤버들의 PR 코드를 구경하며 최소 1개 이상의 코멘트(응원, 질문, 피드백 등)를 남겨주세요 😊
+개발 결과물의 경우 다른 멤버들이 참고하거나 재사용할 수 있도록 필요한 실행 방법과 사용법을 함께 작성해 주시면 더욱 좋습니다.
+
+개인 블로그에 작성한 글이 있다면 간단한 설명과 함께 링크를 남겨주셔도 좋습니다.
 
 <br/>
 
 ## 🏆 명예의 전당 (Upstream 기여 내역)
-외부 공식 오픈소스 본진(Upstream)에 직접 PR을 꽂아 머지된 자랑스러운 내역입니다. (머지 시 커밋 해시 싱크 및 링크 박제 공간)
 
-@멤버이름 - [외부 레포 이름] 공식 버그 수정 및 기능 추가 PR (#PR번호)
+외부 공식 오픈소스 본진(Upstream)에 직접 PR을 보내 머지된 자랑스러운 내역입니다.
+
+| 기여자 | 오픈소스 | 기여 내용 | PR |
+| --- | --- | --- | --- |
+
+<br/>
+
+## 🌱 지속적인 기여
+
+해당 월의 스터디가 종료된 이후에도 Repository는 계속 열려 있습니다.
+
+언제든 새로운 활용 사례, 기능 개발, 버그 수정, 문서 개선 등의 기여를 환영합니다.
+
+함께 발견하고, 함께 공유하고, 함께 성장해 봐요! 👍
+
+<br/>
+
+## 📌 About OSS MSH
+
+동아리 소개 및 전체 운영 방식은 아래 링크를 참고해 주세요.
+
+https://github.com/oss-msh

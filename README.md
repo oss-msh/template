@@ -31,7 +31,7 @@
 
 <br/>
 
-## 📂 Directory Structure (폴더 구조)
+## 📂 폴더 구조 (Directory Structure)
 
 ```text
 repository/
@@ -66,7 +66,7 @@ Developer Track과 Explorer Track의 폴더는 따로 구분하지 않습니다.
 
 <br/>
 
-## 🤝 Contribution (기여 방법)
+## 🤝 기여 방법 (Contribution)
 
 자신이 발견한 기술, 활용법, 개발 결과물 등을 자유롭게 공유해 주세요.
 
@@ -111,7 +111,7 @@ GitHub 사용에 익숙한 다른 멤버와 협력하여 내용을 문서로 정
 
 <br/>
 
-## 📝 활동 기록
+## 📝 활동 기록 (Activity Log)
 
 기록의 형식이나 분량은 별도로 제한하지 않습니다.
 
@@ -123,7 +123,7 @@ GitHub 사용에 익숙한 다른 멤버와 협력하여 내용을 문서로 정
 
 <br/>
 
-## 🏆 명예의 전당 (Upstream 기여 내역)
+## 🏆 명예의 전당 (Hall of Fame)
 
 외부 공식 오픈소스 본진(Upstream)에 직접 PR을 보내 머지된 자랑스러운 내역입니다.
 
@@ -132,7 +132,7 @@ GitHub 사용에 익숙한 다른 멤버와 협력하여 내용을 문서로 정
 
 <br/>
 
-## 🌱 지속적인 기여
+## 🌱 지속적인 기여 (Ongoing Contribution)
 
 해당 월의 스터디가 종료된 이후에도 Repository는 계속 열려 있습니다.
 
